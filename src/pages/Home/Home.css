@@ -1,0 +1,79 @@
+.hero {
+    position: relative;
+    width: 100%;
+    /* overflow: hidden; removed to allow footer visibility */
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.hero:hover .banner-img {
+    transform: scale(1.05);
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: center;
+    text-shadow: 3px 3px 12px rgba(0,0,0,0.75);
+    background: rgba(0, 0, 0, 0.35);
+    padding: 25px 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .hero-caption {
+        font-size: 2rem;
+        padding: 15px 0;
+    }
+}
+
+.hero-btns {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px; /* fixed typo */
+}
+
+.hero-btns img {
+    width: 25px;
+}
+
+.hero-btns .btn {
+    border: 0;
+    outline: 0;
+    padding: 8px 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-btns .btn.dark-btn {
+    background: #6d6d6eb3;
+    color: #fff;
+}
+
+.hero-btns .btn:hover {
+    background: #ffffffbf;
+}
+
+.hero-btns .btn.dark-btn:hover {
+    background: #6d6d6e66;
+}
+
+.more-cards {
+    padding-left: 6%;
+}

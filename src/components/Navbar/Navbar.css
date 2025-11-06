@@ -1,0 +1,118 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  font-size: 14px;
+  color: #e5e5e5;
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 10%, transparent);
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+/* Dark navbar on scroll */
+.nav-dark {
+  background-color: #141414;
+}
+
+/* Left section */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Logo */
+.navbar-logo {
+  width: 100px;
+  cursor: pointer;
+}
+
+/* Menu */
+.navbar-left ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Menu items */
+.navbar-left ul li {
+  font-weight: 500;
+}
+
+.navbar-left ul li a {
+  color: #b3b3b3;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar-left ul li a:hover {
+  color: #fff;
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Icons */
+.icons {
+  width: 20px;
+  height: 20px;
+}
+
+/* Icon buttons */
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Children text */
+.children-text {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Profile */
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.profile {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.caret {
+  width: 12px;
+  height: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-left ul {
+    display: none;
+  }
+
+  .navbar-logo {
+    width: 80px;
+  }
+}

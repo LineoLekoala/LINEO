@@ -1,0 +1,53 @@
+.footer {
+  width: 100%;
+  background-color: #000; /* black background */
+  color: #fff;            /* text white */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column; /* stack elements vertically */
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px; /* space between icons and links */
+}
+
+.footer-icons img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.footer-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;       /* wrap links to next line if needed */
+  justify-content: center;
+  gap: 15px;
+  list-style: none;      /* remove bullets */
+  padding: 0;
+  margin: 0 0 20px 0;    /* bottom space before copyright */
+}
+
+.footer ul li {
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer ul li:hover {
+  color: #b3b3b3; /* subtle hover effect */
+}
+
+.footer .copyright-text {
+  font-size: 13px;
+  text-align: center;
+  color: #888;
+}

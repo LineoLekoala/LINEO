@@ -1,0 +1,69 @@
+/* Container for each row */
+.title-cards {
+  margin: 20px 0;
+  padding-bottom: 10px;
+  width: 100%;
+  overflow: visible;        /* ensure title is visible */
+  background-color: #000;   /* black background */
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+/* Row title */
+.row-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;             /* white text */
+  margin: 0 0 15px 20px;   /* margin bottom and align left with cards */
+}
+
+/* Card list container */
+.card-list {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;        /* horizontal scroll */
+  flex-wrap: nowrap;
+  padding-left: 20px;
+  scroll-behavior: smooth;
+}
+
+/* Hide scroll bar for Chrome/Edge/Safari */
+.card-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Individual card */
+.card {
+  flex: 0 0 auto;          /* prevent shrinking */
+  width: 240px;
+  height: 135px;
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #111;   /* dark card background */
+}
+
+/* Card image */
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Card overlay text */
+.card p {
+  position: absolute;
+  bottom: 5px;
+  left: 5px;                 /* move text to left for readability */
+  margin: 0;
+  padding: 3px 6px;
+  background: rgba(0, 0, 0, 0.6);  /* semi-transparent dark overlay */
+  color: #fff;                     /* white text */
+  font-size: 12px;
+  border-radius: 3px;
+  max-width: 90%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

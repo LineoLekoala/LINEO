@@ -1,0 +1,45 @@
+/* Player container */
+.player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 70px; /* to leave space for back button */
+  background-color: #000; /* optional, for cinema look */
+}
+
+/* Back button */
+.player img.back-button {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 50px;
+  z-index: 1000;
+  cursor: pointer;
+}
+
+/* YouTube trailer */
+.player iframe {
+  width: 100%;
+  max-width: 1200px; /* optional max size */
+  height: 70vh; /* fill 70% of viewport height */
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Movie info */
+.play-info {
+  width: 90%;
+  max-width: 1200px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+/* Reviews section */
+.reviews-section {
+  width: 90%;
+  max-width: 1200px;
+  margin-bottom: 50px;
+  color: #fff;
+}

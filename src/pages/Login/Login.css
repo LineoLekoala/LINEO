@@ -1,0 +1,153 @@
+/* Login page container */
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 20px 8%;
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('/background_banner.jpg'); /* image from public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+}
+
+/* Logo */
+.login-logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+/* Login form container */
+.login-form {
+  width: 100%;
+  max-width: 450px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+  padding: 60px 40px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Sign In / Sign Up title */
+.login-form h1 {
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 28px;
+}
+
+/* Input fields */
+.login-form input {
+  width: 100%;
+  height: 50px;
+  background: #333;
+  color: white;
+  margin: 12px 0;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.login-form input::placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ccc;
+}
+
+/* Submit button */
+.login-form button {
+  width: 100%;
+  background: #e50914;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-form button:hover {
+  background: #f6121d;
+}
+
+/* Error message styling */
+.error-message {
+  color: #ff4c4c;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: left;
+}
+
+/* Form help section */
+.form-help {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #b3b3b3;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* Checkbox container */
+.remember {
+  display: flex;  
+  align-items: center;
+  gap: 5px;
+}
+
+.remember input {
+  width: 18px;
+  height: 18px;
+}
+
+/* 'Need Help?' link */
+.form-help p {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Form switch (e.g., Sign Up / Sign In toggle) */
+.form-switch {
+  margin-top: 40px;
+  color: #737373;
+  font-size: 14px;
+  text-align: center;
+}
+
+.form-switch span {
+  margin-left: 6px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 480px) {
+  .login-form {
+    padding: 40px 20px;
+  }
+
+  .login-form h1 {
+    font-size: 24px;
+  }
+
+  .login-form input {
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .login-form button {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
